@@ -1,0 +1,155 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: Arial, sans-serif;
+}
+body {
+ background-color: #f5f6fa;
+ padding: 40px 20px;
+}
+.ekrani {
+ display: flex;
+ justify-content: center;
+ width: 100%;
+}
+.komentarebiskonteineri {
+ max-width: 730px;
+ width: 100%;
+ display: flex;
+ flex-direction: column;
+ gap: 20px;
+}
+.kartochka {
+ background-color: #ffffff;
+ padding: 24px;
+ border-radius: 8px;
+ display: flex;
+ gap: 24px;
+ align-items: flex-start;
+}
+.laqebisbloki {
+ background-color: #f5f6fa;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 12px;
+ padding: 10px;
+ border-radius: 8px;
+ min-width: 40px;
+}
+.laqebisknopka {
+ background: none;
+ border: none;
+ color: #bebeea;
+ font-size: 16px;
+ font-weight: bold;
+ cursor: pointer;
+}
+.laqebiscifri {
+ color: #5357b6;
+ font-weight: bold;
+ font-size: 15px;
+}
+.kontentisbloki {
+ flex: 1;
+}
+.zedazoli {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 15px;
+}
+.userinf {
+ display: flex;
+ align-items: center;
+ gap: 15px;
+}
+.ava {
+ border-radius: 50%;
+ object-fit: cover;
+}
+.saxeli {
+ color: #332525;
+ font-weight: bold;
+ font-size: 15px;
+}
+.shenteqi {
+ background-color: #5357b6;
+ color: #ffffff;
+ font-size: 11px;
+ padding: 2px 6px;
+ border-radius: 3px;
+ font-weight: bold;
+}
+.dro {
+ color: #67727e;
+ font-size: 14px;
+}
+.pasuxisknopka, .editisknopka {
+ background: none;
+ border: none;
+ color: #5357b6;
+ font-weight: bold;
+ font-size: 15px;
+ cursor: pointer;
+}
+.tsashlisknopka {
+ background: none;
+ border: none;
+ color: #ed6368;
+ font-weight: bold;
+ font-size: 15px;
+ cursor: pointer;
+ margin-right: 15px;
+}
+.knopkebisjgufi {
+ display: flex;
+ align-items: center;
+}
+.teqsti {
+ color: #67727e;
+ font-size: 15px;
+ line-height: 1.5;
+}
+.atagi {
+ color: #5357b6;
+ font-weight: bold;
+}
+.pasuxebisgarsi {
+ display: flex;
+ flex-direction: column;
+ gap: 20px;
+ padding-left: 40px;
+ border-left: 2px solid #e9ecf3;
+ margin-left: 40px;
+}
+.axalikomentari {
+ background-color: #ffffff;
+ padding: 24px;
+ border-radius: 8px;
+ display: flex;
+ gap: 16px;
+ align-items: flex-start;
+}
+.teqstisveli {
+ flex: 1;
+ height: 95px;
+ border: 1px solid #e9ecf3;
+ border-radius: 8px;
+ padding: 12px 24px;
+ resize: none;
+ font-size: 15px;
+ color: #332525;
+ outline: none;
+}
+.gagzavnisknopka {
+ background-color: #5357b6;
+ color: #ffffff;
+ border: none;
+ padding: 12px 28px;
+ border-radius: 8px;
+ font-weight: bold;
+ font-size: 15px;
+ cursor: pointer;
+}
